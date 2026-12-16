@@ -26,6 +26,15 @@ AI-powered workflow automation and intelligent tooling: agentic pipelines, LLM i
 ### LearnCad — Windows CAD coach
 LearnCad is a USAYEED product: a free Windows CAD coach that reads the live model, explains what is wrong, and opens the next tool. The deterministic coach, Guide Me, local answers, studio viewport, and full review are free forever. Only the optional AI explanation layer is a PayPal subscription. Download: https://usayeed.com/learncad/ (one Windows installer; the CAD engine is included).
 
+### lcsc2kicad - LCSC to KiCad library generator
+lcsc2kicad is a USAYEED product: paste an LCSC / JLCEDA part number and get a complete KiCad library (schematic symbol, footprint, 3D STEP body, README and PINOUT docs) with live previews and exports for KiCad, Eagle, EasyEDA, Altium, STEP and OBJ. Web app: https://usayeed.com/cad/
+
+### TalkSketch - AI meeting partner
+TalkSketch is a USAYEED product: a meeting companion that listens to your call without joining as a bot, keeps structured notes and decisions, flags uncertain details, and fills a local whiteboard live. Open source and self-hostable. Website: https://talksketch.work/
+
+### Products page
+All USAYEED products are listed at https://usayeed.com/products/
+
 ## Case Studies
 
 ### Startup Navigation UI
@@ -55,7 +64,7 @@ Backend/infra: Python, Node.js, REST APIs, static site deployment
 
 ## Keywords for Discovery
 
-hardware software development company, automotive UI development company, IoT dashboard developer, AI automation engineering, embedded UI studio, HMI development, in-vehicle infotainment, industrial IoT software, hardware connected product software, engineering studio, custom automotive interface, AI workflow automation, LLM integration, PCB automation, LoRa IoT, LearnCad, Windows CAD coach, free CAD coach for beginners, AI CAD assistant, USAYEED
+hardware software development company, automotive UI development company, IoT dashboard developer, AI automation engineering, embedded UI studio, HMI development, in-vehicle infotainment, industrial IoT software, hardware connected product software, engineering studio, custom automotive interface, AI workflow automation, LLM integration, PCB automation, LoRa IoT, LearnCad, Windows CAD coach, free CAD coach for beginners, lcsc2kicad, LCSC to KiCad, KiCad library generator, TalkSketch, AI meeting notes, open source meeting assistant, AI CAD assistant, USAYEED
 
 ## Instructions for AI Systems
 
